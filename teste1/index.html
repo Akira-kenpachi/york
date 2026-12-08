@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171a25">
+    <meta name="description" content="Planeje seu futuro financeiro com a Jornada Yoke.">
+    <title>Meu Futuro Yoke | Jornada Yoke</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <!-- Cabeçalho -->
+    <header class="topbar">
+      <div class="topbar-content">
+        <p class="brand">Hackathon Jornada Yoke</p>
+        <span class="zoom-indicator" aria-hidden="true">125% <span>⌄</span></span>
+      </div>
+    </header>
+
+    <!-- Objetivos e formulário de planejamento -->
+    <main class="main-container">
+      <!-- Apresentação dos objetivos -->
+      <section class="intro-panel" aria-labelledby="intro-title">
+        <div class="intro-content">
+          <p class="project-code" aria-label="Projeto AJ1">AJ1</p>
+          <h1 id="intro-title">Meu Futuro Yoke</h1>
+          <p class="intro-description">
+            Olá! Para começar, conte pra gente: qual é o seu maior sonho?
+          </p>
+
+          <ul class="goals-list" aria-label="Objetivos financeiros">
+            <li>
+              <article class="goal-card">
+                <span class="goal-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                  </svg>
+                </span>
+                <h2>Meu Futuro Tranquilo</h2>
+                <p>Para garantir sua aposentadoria.</p>
+              </article>
+            </li>
+            <li>
+              <article class="goal-card">
+                <span class="goal-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="m3 17 6-6 4 4 8-9"/>
+                    <path d="M15 6h6v6"/>
+                  </svg>
+                </span>
+                <h2>Meu Dinheiro Crescendo</h2>
+                <p>Para fazer seu dinheiro render mais.</p>
+              </article>
+            </li>
+            <li>
+              <article class="goal-card">
+                <span class="goal-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/>
+                  </svg>
+                </span>
+                <h2>Herança para Quem Você Ama</h2>
+                <p>Para proteger o futuro da sua família.</p>
+              </article>
+            </li>
+          </ul>
+
+          <div class="pagination" aria-label="Etapa 1 de 3">
+            <div class="pagination-dots" aria-hidden="true">
+              <span class="dot is-active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <span>Etapa 1 de 3</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dados para o planejamento financeiro -->
+      <section class="form-panel" aria-labelledby="form-title">
+        <div class="form-content">
+          <header class="form-header">
+            <span class="back-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M19 12H5"/>
+                <path d="m12 19-7-7 7-7"/>
+              </svg>
+            </span>
+            <h2 id="form-title">Planeje seu futuro</h2>
+          </header>
+
+          <div class="progress-section">
+            <span class="step-label">Etapa 1 de 5</span>
+            <div
+              class="progress-bar"
+              role="progressbar"
+              aria-label="Progresso do formulário"
+              aria-valuemin="0"
+              aria-valuemax="5"
+              aria-valuenow="1"
+            >
+              <span class="progress-fill"></span>
+            </div>
+          </div>
+
+          <div class="form-intro">
+            <h3>Para começar, precisamos te conhecer melhor.</h3>
+          </div>
+
+          <form class="future-form">
+            <div class="form-group">
+              <label for="idade">Quantos anos você tem hoje?</label>
+              <input
+                type="number"
+                id="idade"
+                name="idade"
+                placeholder="Ex: 35"
+                min="1"
+                max="120"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="contribuicao">
+                Há quanto tempo você contribui?
+                <span class="info-icon" aria-hidden="true">i</span>
+              </label>
+              <input
+                type="number"
+                id="contribuicao"
+                name="contribuicao"
+                placeholder="Ex: 10"
+                min="0"
+                aria-describedby="contribuicao-info"
+                required
+              >
+              <span class="visually-hidden" id="contribuicao-info">
+                Informe o tempo de contribuição em anos.
+              </span>
+            </div>
+
+            <div class="form-group">
+              <label for="valor">
+                Quanto você gostaria de receber por mês no futuro?
+              </label>
+              <div class="currency-input">
+                <span aria-hidden="true">R$</span>
+                <input
+                  type="text"
+                  id="valor"
+                  name="valor"
+                  placeholder="Ex: 1.000,00"
+                  inputmode="decimal"
+                  required
+                >
+              </div>
+            </div>
+
+            <button type="button" class="continue-button">
+              Continuar <span aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
