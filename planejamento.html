@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJ1 | Planeje seu futuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">AJ<span>1</span></a>
+    <span class="top-note">Planeje seu futuro</span>
+  </header>
+  <main class="single-page">
+    <section class="panel wide">
+      <a class="back" href="index.html">← Voltar</a>
+      <div class="step-line"><span>Etapa 2 de 3</span><div class="progress"><i style="width:66%"></i></div></div>
+      <h2>Como você pretende guardar dinheiro?</h2>
+      <p class="muted">Escolha uma opção para completar seu planejamento.</p>
+
+      <label for="frequency">Com que frequência pretende guardar dinheiro?</label>
+      <select id="frequency" required>
+        <option value="">Selecione uma opção</option>
+        <option value="Toda semana">Toda semana</option>
+        <option value="Todo mês">Todo mês</option>
+        <option value="Quando for possível">Quando for possível</option>
+      </select>
+
+      <div class="feature">
+        <div class="feature-art" role="img" aria-label="Ilustração de uma pessoa planejando suas finanças">
+          <div class="sun"></div><div class="coin coin-one">R$</div><div class="coin coin-two">+</div>
+          <div class="plant">♧</div><div class="chart"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div>
+          <h3>Pequenos passos, grandes planos</h3>
+          <p class="muted">Organizar seus objetivos é o primeiro passo para pensar no futuro.</p>
+        </div>
+      </div>
+      <p class="error" id="error2" aria-live="polite"></p>
+      <button class="primary" id="goResults" type="button">Ver meu resultado <span>→</span></button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
