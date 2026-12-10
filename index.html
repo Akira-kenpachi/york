@@ -3,185 +3,193 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Planeje seu futuro financeiro com o Meu Futuro Yoke.">
-  <title>Meu Futuro Yoke | Planeje seu futuro</title>
+  <meta name="theme-color" content="#123c38">
+  <meta name="description" content="Planeje a aposentadoria e proteja o futuro da sua família com o Meu Futuro Yoke.">
+  <title>Meu Futuro Yoke | Planejamento financeiro</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Controles CSS para a navegação entre etapas (sem JavaScript) -->
   <input class="screen-control" type="radio" name="screen" id="screen-one" checked>
   <input class="screen-control" type="radio" name="screen" id="screen-two">
   <input class="screen-control" type="radio" name="screen" id="screen-success">
 
   <header class="topbar">
-    <a class="brand" href="#" aria-label="Meu Futuro Yoke - início">
-      <span class="brand-mark">Y</span>
-      <span>Hackathon Jornada Yoke</span>
+    <a class="brand" href="#inicio" aria-label="Meu Futuro Yoke - início">
+      <span class="brand-mark" aria-hidden="true">Y</span>
+      <span class="brand-name">Meu Futuro <strong>Yoke</strong></span>
     </a>
-    <span class="topbar-note">SEU FUTURO COMEÇA AGORA</span>
+    <span class="topbar-note"><span class="status-dot"></span> Planejamento seguro</span>
   </header>
 
-  <main class="page">
+  <main class="page" id="inicio">
     <div class="layout">
       <aside class="intro-card">
         <div class="intro-content">
-          <div class="monogram">AJ1</div>
-          <p class="eyebrow">PLANEJAMENTO FINANCEIRO</p>
-          <h1>Meu Futuro Yoke</h1>
-          <p class="intro-copy">Olá! Para começar, conte pra gente: qual é o seu maior sonho?</p>
+          <div class="intro-header">
+            <span class="mini-mark">Y</span>
+            <span class="eyebrow">Seu plano começa aqui</span>
+          </div>
+          <h1>Construa hoje a vida que você imagina para amanhã.</h1>
+          <p class="intro-copy">Em poucos passos, descubra um caminho claro para seus objetivos financeiros.</p>
 
-          <div class="goal-preview">
-            <div class="goal-icon shield-icon" aria-hidden="true">♡</div>
-            <div>
-              <h2>Meu Futuro Tranquilo</h2>
-              <p>Para garantir sua aposentadoria.</p>
-            </div>
+          <div class="benefit-list" aria-label="Benefícios">
+            <button type="button" class="benefit" data-objective="renda" aria-label="Escolher renda no futuro: planeje sua aposentadoria">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-2.9 8.2-7 10-4.1-1.8-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg>
+              </span>
+              <div><strong>Mais tranquilidade</strong><small>Planeje sua aposentadoria</small></div>
+            </button>
+            <button type="button" class="benefit" data-objective="patrimonio" aria-label="Escolher patrimônio objetivo: faça seu patrimônio crescer">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>
+              </span>
+              <div><strong>Mais possibilidades</strong><small>Faça seu patrimônio crescer</small></div>
+            </button>
+            <button type="button" class="benefit" data-objective="familia" aria-label="Escolher proteção familiar: cuide de quem você ama">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 12l-8 8-8-8a5 5 0 017-7l1 1 1-1a5 5 0 017 7z"/></svg>
+              </span>
+              <div><strong>Proteção familiar</strong><small>Cuide de quem você ama</small></div>
+            </button>
           </div>
-          <div class="goal-preview">
-            <div class="goal-icon trend-icon" aria-hidden="true">↗</div>
-            <div>
-              <h2>Meu Dinheiro Crescendo</h2>
-              <p>Para fazer seu dinheiro render mais.</p>
-            </div>
-          </div>
-          <div class="goal-preview">
-            <div class="goal-icon heart-icon" aria-hidden="true">♥</div>
-            <div>
-              <h2>Herança para Quem Você Ama</h2>
-              <p>Para proteger o futuro da sua família.</p>
-            </div>
-          </div>
-          <div class="intro-pagination">
-            <span class="pagination-pill"></span><span></span><span></span>
-            <small>Etapa 1 de 3</small>
+
+          <div class="trust-row">
+            <span class="avatars" aria-hidden="true"><i>A</i><i>M</i><i>L</i></span>
+            <span><strong>Mais de 10 mil planos</strong><small>guiados com confiança</small></span>
           </div>
         </div>
-        <div class="decor decor-one"></div>
-        <div class="decor decor-two"></div>
+        <div class="intro-decoration" aria-hidden="true">
+          <span class="orb orb-one"></span>
+          <span class="orb orb-two"></span>
+          <svg viewBox="0 0 240 150"><path d="M15 128C62 128 72 78 118 78s45-48 107-48"/><path d="M22 128h196"/></svg>
+        </div>
       </aside>
 
       <section class="wizard-card" aria-label="Formulário de planejamento">
-        <!-- ETAPA 1 -->
         <section class="step step-one">
           <div class="step-heading">
-            <span class="step-symbol">↗</span>
-            <div>
-              <p class="eyebrow">PLANEJE SEU FUTURO</p>
-              <h2>Vamos começar?</h2>
-            </div>
+            <div><p class="eyebrow">Comece por aqui</p><h2>Vamos planejar seu futuro</h2></div>
+            <span class="secure-label"><span>✓</span> Dados protegidos</span>
           </div>
-          <div class="progress-info"><span>Etapa 1 de 3</span><span>33%</span></div>
-          <div class="progress-track"><span class="progress-fill fill-one"></span></div>
+          <div class="progress-wrap">
+            <div class="progress-info"><span>Etapa 1 de 3</span><span>33%</span></div>
+            <div class="progress-track"><span class="progress-fill fill-one"></span></div>
+          </div>
 
           <div class="form-heading">
-            <span class="step-kicker">UM POUCO SOBRE VOCÊ</span>
-            <h2>Para começar, precisamos te conhecer melhor.</h2>
-            <p>Preencha as informações abaixo para dar o primeiro passo do seu planejamento.</p>
+            <span class="step-kicker">Um pouco sobre você</span>
+            <h2>Conte-nos seus objetivos</h2>
+            <p>Essas informações ajudam a personalizar sua experiência.</p>
           </div>
 
-          <div class="fields">
-            <label class="field">
-              <span>Quantos anos você tem hoje?</span>
-              <input type="number" min="18" max="100" placeholder="Ex.: 35">
+          <form class="fields" id="profile-form" novalidate>
+            <label class="field" for="age">
+              <span>Qual é a sua idade?</span>
+              <div class="input-shell">
+                <input id="age" name="age" type="number" min="18" max="100" inputmode="numeric" placeholder="Ex.: 35" required>
+                <small>anos</small>
+              </div>
             </label>
-            <label class="field">
+            <label class="field" for="contribution-years">
               <span>Há quanto tempo você contribui?</span>
-              <input type="number" min="0" max="80" placeholder="Ex.: 10">
-              <small>Informe aproximadamente quantos anos você já contribuiu.</small>
+              <div class="input-shell">
+                <input id="contribution-years" name="contributionYears" type="number" min="0" max="80" inputmode="numeric" placeholder="Ex.: 10">
+                <small>anos</small>
+              </div>
             </label>
-            <label class="field">
-              <span>Quanto você gostaria de receber por mês no futuro?</span>
-              <div class="input-with-prefix"><span>R$</span><input type="number" min="0" placeholder="Ex.: 5.000,00"></div>
+            <label class="field" for="monthly-income">
+              <span>Quanto gostaria de receber por mês?</span>
+              <div class="input-shell currency-shell"><b>R$</b><input id="monthly-income" name="monthlyIncome" type="text" inputmode="numeric" placeholder="5.000,00" required></div>
             </label>
-          </div>
-          <div class="step-actions">
-            <label for="screen-two" class="primary-button">Continuar <span>→</span></label>
+          </form>
+          <div class="step-actions step-actions-one">
+            <button type="button" class="primary-button" id="continue-profile">Continuar <span aria-hidden="true">→</span></button>
           </div>
         </section>
 
-        <!-- ETAPA 2 -->
         <section class="step step-two">
           <div class="step-heading">
-            <span class="step-symbol">↗</span>
-            <div>
-              <p class="eyebrow">YOKE SEGUROS</p>
-              <h2>Seu objetivo</h2>
-            </div>
+            <div><p class="eyebrow">Seu plano</p><h2>Escolha seu objetivo</h2></div>
+            <span class="secure-label"><span>✓</span> Dados protegidos</span>
           </div>
-          <div class="progress-info"><span>Etapa 2 de 3</span><span>66%</span></div>
-          <div class="progress-track"><span class="progress-fill fill-two"></span></div>
+          <div class="progress-wrap">
+            <div class="progress-info"><span>Etapa 2 de 3</span><span>66%</span></div>
+            <div class="progress-track"><span class="progress-fill fill-two"></span></div>
+          </div>
 
           <div class="form-heading">
-            <span class="step-kicker">SEU PLANO, SUAS ESCOLHAS</span>
-            <h2>Qual é o seu objetivo?</h2>
-            <p>Escolha o que mais combina com o futuro que você deseja construir.</p>
+            <span class="step-kicker">Personalize a estratégia</span>
+            <h2>O que você busca alcançar?</h2>
+            <p>Você poderá ajustar tudo ao falar com um especialista.</p>
           </div>
 
-          <div class="choice-list">
+          <div class="choice-list" role="radiogroup" aria-label="Objetivo financeiro">
             <label class="choice-card">
-              <input type="radio" name="objective" checked>
-              <span class="choice-check"></span>
-              <span class="choice-icon">◈</span>
-              <span class="choice-text"><strong>Rendimento Anual</strong><small>Quero acompanhar o crescimento do meu dinheiro.</small></span>
+              <input type="radio" name="objective" value="renda" checked>
+              <span class="choice-check" aria-hidden="true"></span>
+              <span class="choice-icon" aria-hidden="true">↗</span>
+              <span class="choice-text"><strong>Renda no futuro</strong><small>Crescer minha reserva e receber uma renda mensal.</small></span>
             </label>
             <label class="choice-card">
-              <input type="radio" name="objective">
-              <span class="choice-check"></span>
-              <span class="choice-icon">▣</span>
-              <span class="choice-text"><strong>Valor Total</strong><small>Quero alcançar um valor específico no futuro.</small></span>
+              <input type="radio" name="objective" value="patrimonio">
+              <span class="choice-check" aria-hidden="true"></span>
+              <span class="choice-icon" aria-hidden="true">◎</span>
+              <span class="choice-text"><strong>Patrimônio objetivo</strong><small>Alcançar um valor definido em uma data futura.</small></span>
+            </label>
+            <label class="choice-card">
+              <input type="radio" name="objective" value="familia">
+              <span class="choice-check" aria-hidden="true"></span>
+              <span class="choice-icon" aria-hidden="true">♡</span>
+              <span class="choice-text"><strong>Proteção familiar</strong><small>Garantir segurança e cuidado para quem você ama.</small></span>
             </label>
           </div>
 
-          <label class="field return-field">
+          <label class="field return-field" for="annual-rate">
             <span>Quanto você espera que seu dinheiro renda por ano?</span>
-            <div class="input-with-suffix"><input type="number" min="0" max="100" value="10"><span>%</span></div>
-            <small>Ex.: 10% ao ano. Uma estimativa para seu planejamento.</small>
+            <div class="input-shell rate-shell"><input id="annual-rate" type="number" min="0" max="100" value="10" inputmode="decimal"><small>% ao ano</small></div>
           </label>
 
           <div class="step-actions split-actions">
-            <label for="screen-one" class="back-button">← Voltar</label>
-            <label for="screen-success" class="primary-button">Continuar <span>→</span></label>
+            <label for="screen-one" class="back-button"><span aria-hidden="true">←</span> Voltar</label>
+            <button type="button" class="primary-button" id="finish-plan">Ver meu plano <span aria-hidden="true">→</span></button>
           </div>
         </section>
 
-        <!-- ETAPA 3 / SUCESSO -->
         <section class="step step-success">
           <div class="success-top">
-            <span class="step-symbol">✓</span>
-            <p class="eyebrow">SUCESSO</p>
-          </div>
-          <div class="success-art" aria-label="Ilustração de uma árvore representando crescimento e segurança">
-            <div class="tree">
-              <div class="tree-crown crown-a"></div>
-              <div class="tree-crown crown-b"></div>
-              <div class="tree-crown crown-c"></div>
-              <div class="tree-crown crown-d"></div>
-              <div class="tree-trunk"></div>
-              <div class="tree-branch branch-a"></div>
-              <div class="tree-branch branch-b"></div>
-              <div class="tree-ground"></div>
-            </div>
-            <span class="art-spark spark-a">✦</span><span class="art-spark spark-b">✧</span>
+            <p class="eyebrow">Plano criado</p>
+            <span class="complete-badge">✓ Concluído</span>
           </div>
           <div class="success-copy">
-            <span class="success-tag">SEU FUTURO, SEU PLANO</span>
-            <h2>Deixe segurança para sua família</h2>
-            <p>Com a Yoke, seu dinheiro pode ser uma herança para quem você ama, e você ainda tem tranquilidade para viver sem preocupações.</p>
+            <span class="success-icon" aria-hidden="true">✓</span>
+            <h2>Você deu o primeiro passo.</h2>
+            <p>Seu perfil já está pronto. Confira um resumo do que você deseja construir.</p>
           </div>
-          <a class="primary-button recommendation-button" href="#recomendacoes">Ver Recomendações <span>→</span></a>
+          <div class="plan-summary">
+            <div><span>Idade atual</span><strong id="summary-age">—</strong></div>
+            <div><span>Renda desejada</span><strong id="summary-income">—</strong></div>
+            <div><span>Expectativa anual</span><strong id="summary-rate">—</strong></div>
+          </div>
+          <div class="success-note">
+            <span aria-hidden="true">♡</span>
+            <p><strong>Proteja o que é importante.</strong><br>Seu plano pode evoluir com você e cuidar de quem você ama.</p>
+          </div>
+          <a class="primary-button recommendation-button" href="#recomendacoes">Ver próximos passos <span aria-hidden="true">→</span></a>
           <label for="screen-two" class="restart-link">← Revisar minhas respostas</label>
         </section>
       </section>
     </div>
 
     <section class="recommendations" id="recomendacoes">
-      <span class="eyebrow">PRÓXIMO PASSO</span>
-      <h2>Suas escolhas constroem o amanhã.</h2>
-      <p>Converse com um especialista para conhecer opções de planejamento e proteção financeira adequadas aos seus objetivos.</p>
-      <a href="#topo" class="text-link">Voltar ao início ↑</a>
+      <div>
+        <span class="eyebrow">Próximo passo</span>
+        <h2>Transforme seu objetivo em um plano real.</h2>
+        <p>Converse com um especialista e descubra as opções adequadas ao seu momento de vida.</p>
+      </div>
+      <a href="#inicio" class="secondary-button">Voltar ao início <span aria-hidden="true">↑</span></a>
     </section>
 
     <footer class="footer">
@@ -189,5 +197,6 @@
       <span>Planeje hoje. Viva melhor amanhã.</span>
     </footer>
   </main>
+  <script src="script.js"></script>
 </body>
 </html>
